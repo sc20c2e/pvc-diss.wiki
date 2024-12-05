@@ -21,7 +21,7 @@ This project investigates the Partial Vertex Cover problem which is a computatio
 
 ## Plan ## 
 ### Foundation Phase ### 
-Goal: Build foundational knowledge.
+_Build foundational knowledge._
 
 * Understand the Partial Vertex Cover problem, bounded degeneracy, and planar graphs.
 * Read key papers on the algorithms.
@@ -33,7 +33,7 @@ Deliverables:
 * Repository set up.
 
 ### Implementation of the First Algorithm ### 
-Goal: Implement and test the single-exponential parameterised algorithm.
+_Implement and test the single-exponential parameterised algorithm._
 
 * Implement the first algorithm (weighted PVC on 𝑑-degenerate graphs).
 * Test for correctness.
@@ -45,7 +45,7 @@ Deliverables:
 * Initial results from basic test cases.
 
 ### Implementation of the Second Algorithm ### 
-Goal: Implement the polynomial compression algorithm.
+_Implement the polynomial compression algorithm._
 
 * Implement the polynomial compression algorithm, starting with unweighted instances.
 * Extend the implementation to handle weighted instances.
@@ -56,7 +56,7 @@ Deliverables:
 * Validation of both algorithms on simple graphs.
 
 ### Testing and Evaluation ###
-Goal: Develop test cases and evaluate both algorithms rigorously.
+_Develop test cases and evaluate both algorithms rigorously._
 
 * Generate comprehensive test cases.
 * Run the algorithms on all test cases.
@@ -67,7 +67,7 @@ Deliverables:
 * Data on performance metrics for both algorithms.
 
 ### Performance Analysis and Reporting ### 
-Goal: Analyse and document the performance of the algorithms.
+_Analyse and document the performance of the algorithms._
 
 * Perform detailed performance analysis using collected data.
 * Create visualisations (graphs, charts) to compare the algorithms.
@@ -79,7 +79,7 @@ Deliverables:
 * Updated and complete repository.
 
 ### Finalisation ### 
-Goal: Finalise and submit all deliverables.
+_Finalise and submit all deliverables._
 
 * Conduct a review of the report.
 * Address any remaining issues in the algorithms or tests.
