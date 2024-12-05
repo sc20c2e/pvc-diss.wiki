@@ -8,24 +8,24 @@ This project investigates the Partial Vertex Cover problem which is a computatio
 
 **Objective 3:** Next, I will create a comprehensive set of test cases to rigorously evaluate the performance of the implemented algorithms. Utilising benchmark test available online will be part of the process.
 
-**Objective 4:** Lastly, a detailed performance analysis of the implemented algorithms on different graph classes will be reported by me. The analysis will compare their efficiency, accuracy, and scalability across the developed test cases.
+**Objective 4:** Lastly, a detailed performance analysis of the implemented algorithms on different graph classes will be reported by me. The analysis will compare their efficiency, accuracy and scalability across the developed test cases.
 
 ## Deliverables ##
-**Deliverable 1:** I will write a detailed report covering the background research, methodology, implementation and analysis of Partial Vertex Cover algorithms on planar and bounded treewidth graphs, providing insights and conclusions drawn from the project. This report supports Objectives 1, 2, and 4.
+**Deliverable 1:** I will write a detailed report covering the background research, methodology, implementation and analysis of Partial Vertex Cover algorithms on planar and bounded treewidth graphs, providing insights and conclusions drawn from the project. This report supports Objectives 1, 2 and 4.
 
-**Deliverable 2:** I will keep a well-organized repository containing the implemented algorithms and associated scripts for generating and testing on different graph cases. This repository will include code, documentation, and usage instructions, addressing Objectives 2, 3, and 4.
+**Deliverable 2:** I will keep a well organised repository containing the implemented algorithms and associated scripts for generating and testing on different graph cases. This repository will include code, documentation and usage instructions, addressing Objectives 2, 3 and 4.
 
 **Deliverable 3:** I will develop a set of test cases to thoroughly assess algorithm performance on planar and bounded treewidth structures. This deliverable addresses Objective 3.
 
-**Delvierable 4:** I will write a concise report with data visualizations summarizing the comparative performance of each algorithm based on key metrics like runtime, accuracy, and scalability, across different graph types. This report relates to Objectives 2 and 4.
+**Delvierable 4:** I will write a concise report with data visualizations summarizing the comparative performance of each algorithm based on key metrics like runtime, accuracy and scalability, across different graph types. This report relates to Objectives 2 and 4.
 
 ## Plan ## 
 ### Foundation Phase ### 
 _Build foundational knowledge._
 
-* Understand the Partial Vertex Cover problem, bounded degeneracy, and planar graphs.
+* Understand the Partial Vertex Cover problem, bounded degeneracy and planar graphs.
 * Read key papers on the algorithms.
-* Set up a version-controlled repository.
+* Set up a repository.
 * Outline the implementation plan for the two algorithms.
 
 Deliverables:
@@ -72,7 +72,7 @@ _Analyse and document the performance of the algorithms._
 * Perform detailed performance analysis using collected data.
 * Create visualisations (graphs, charts) to compare the algorithms.
 * Write the performance analysis section of the report.
-* Refine the repository, ensuring all code, test cases, and documentation are organised.
+* Refine the repository, ensuring all code, test cases and documentation are organised.
 
 Deliverables:
 * Performance analysis section of the report.
@@ -83,8 +83,8 @@ _Finalise and submit all deliverables._
 
 * Conduct a review of the report.
 * Address any remaining issues in the algorithms or tests.
-* Submit the final report, repository, and all deliverables.
+* Submit the final report, repository and all deliverables.
 
 Deliverables:
 * Final project report.
-* Complete, well-documented repository.
+* Complete, well documented repository.
